@@ -1,7 +1,4 @@
-# Angular Training
-[`Angular Playground`](https://stackblitz.com/fork/angular)
-
-## Index
+# Index
 1. [Typescript Basic](#1-typescript-basic)
 2. [Data Types, Functions and Variables](#2-data-types-functions-and-variables)
 3. [Angular Architecture](#3-angular-architecture)
